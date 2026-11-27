@@ -1,8 +1,8 @@
 {
-  "latestVersion": "3.3.45",
-  "latestVersionCode": 513670,
+  "latestVersion": "3.3.46",
+  "latestVersionCode": 513671,
   "disableRequest": {
-    "below": 513670
+    "below": 513671
   },
   "url": "https://play.google.com/store/apps/details?id=com.reacstor.medium",
   "releaseNotes": [
